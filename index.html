@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>uMouse 2.0 个人 AI 工作助手 | 声云 Sonicloud</title>
+  <link rel="stylesheet" href="./assets/dingtalk-theme.css?v=20261208a" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='18' fill='%2310B981'%3Eu%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- 1:1 声云官网全局顶部导航栏 -->
+  <header class="sc-header">
+    <div class="sc-header-inner">
+      <div class="sc-header-left">
+        <a href="https://sinicloud.com/" class="sc-brand" aria-label="Sonicloud 首页">
+          <img src="./assets/shared/sonicloud-official-logo.png" alt="Sonicloud" height="27" style="height:27px;width:auto;" />
+        </a>
+        <nav class="sc-nav" aria-label="主导航">
+          <a href="https://sinicloud.com/technology/">核心技术</a>
+          <div class="sc-nav-dropdown">
+            <a href="./" class="is-active" aria-current="page">产品中心</a>
+            <div class="sc-dropdown-panel">
+              <a href="./" class="current">
+                <strong>uMouse 2.0 个人版</strong>
+                <small>个人 AI 工作助手与语音鼠标（当前页）</small>
+              </a>
+              <a href="https://trmachel.github.io/clawmouse-enterprise/" target="_blank" rel="noreferrer">
+                <strong>ClawMouse 企业版</strong>
+                <small>软硬一体企业组织智能平台</small>
+              </a>
+            </div>
+          </div>
+          <a href="https://sinicloud.com/solutions/">行业应用</a>
+          <a href="https://sinicloud.com/open-ecosystem/">开源生态</a>
+          <a href="https://sinicloud.com/business/">产业合作</a>
+          <a href="https://sinicloud.com/about/">关于我们</a>
+        </nav>
+      </div>
+      <div class="sc-header-right">
+        <a href="https://sinicloud.com/experience/" target="_blank" rel="noreferrer" class="sc-ext-link">在线体验 <span class="sc-ext-arrow">↗</span></a>
+        <a href="https://open.sinicloud.com/" target="_blank" rel="noreferrer" class="sc-ext-link">开放平台 <span class="sc-ext-arrow">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 第一幕：钉钉 BannerV2 交互式气泡大标题 + 首屏视频与四大实景证明舞台 -->
+  <section class="dt-hero" id="hero">
+    <div class="container">
+      <button
+        type="button"
+        class="dt-banner-btn"
+        title="点击切换场景"
+        data-hero-scenes='[
+          {"word":"表达成稿","color":"rgb(218, 251, 184)","icon":"🎙️","gradient":"linear-gradient(135deg,#10B981 0%,#059669 55%,#38BDF8 100%)"},
+          {"word":"文件交付","color":"rgb(206, 243, 255)","icon":"📑","gradient":"linear-gradient(135deg,#2563EB 0%,#3B82F6 55%,#38BDF8 100%)"},
+          {"word":"定向改稿","color":"rgb(228, 226, 253)","icon":"✨","gradient":"linear-gradient(135deg,#6366F1 0%,#8B5CF6 60%,#EC4899 100%)"},
+          {"word":"随手办公","color":"rgb(235, 234, 218)","icon":"🖱️","gradient":"linear-gradient(135deg,#1E293B 0%,#334155 55%,#38BDF8 100%)"}
+        ]'
+      >
+        <span class="dt-banner-hint">点击切换场景 ↻</span>
+        <span class="dt-banner-line">
+          <span class="dt-draw-wrap dt-hero-draw" style="--draw-delay: 0.25s;">
+            AI
+            <svg class="dt-draw-svg" viewBox="0 0 120 20" preserveAspectRatio="none">
+              <path class="dt-draw-path" pathLength="1" stroke="#389BFF" d="M4 13C38 5 88 4 116 8C78 10 38 13 16 17" />
+            </svg>
+          </span>
+          <span>时代的新</span>
+          <span class="dt-scene-bubble" style="color: rgb(218, 251, 184);">
+            <svg class="bubble-bg" viewBox="0 0 220 92" preserveAspectRatio="none">
+              <path fill="currentColor" d="M44 4H176C198 4 214 20 214 43C214 58 206 71 194 77L208 89L179 84C175 85 171 85 166 85H44C21 85 5 68 5 45C5 22 21 4 44 4Z" />
+            </svg>
+            <span class="scene-word">表达成稿</span>
+          </span>
+          <span>方式</span>
+        </span>
+        <span class="dt-banner-line">
+          <span>从手边</span>
+          <span class="dt-scene-sticker" style="background: linear-gradient(135deg,#10B981 0%,#059669 55%,#38BDF8 100%);" aria-hidden="true">🎙️</span>
+          <span>开始</span>
+        </span>
+      </button>
+
+      <p class="dt-hero-sub">
+        写报告、做表格、准备演示。软件从手边资料推进完整交付，AI 语音鼠标让你随口说出要点即成正稿。
+      </p>
+      <p class="dt-trust-line">
+        一稿直出 Word / Excel / PPT · 侧栏点选一句话改演示 · 5 大口述场景技能 · 个人词库精确替换 · 仅本机保存隐私记录
+      </p>
+
+      <div class="dt-hero-ctas">
+        <a href="#download" onclick="window.showDtToast && window.showDtToast('⬇️ 正在为您准备 uMouse 2.0 Windows 安装包 (.exe)')" class="btn-pill btn-lg btn-black">↓ 下载 Windows 客户端</a>
+        <a href="#download" onclick="window.showDtToast && window.showDtToast('⬇️ 正在为您准备 uMouse 2.0 macOS 安装包 (.dmg)')" class="btn-pill btn-lg btn-outline">↓ 下载 Mac 客户端</a>
+      </div>
+
+      <!-- 复刻钉钉 ProductsShowcase 切换条 + 精简 KPI 与 macOS 悬浮视窗展台 -->
+      <div class="dt-stage-tabs" data-tab-group="um-hero-stage">
+        <button class="dt-stage-tab active" data-tab-target="um-stage-video">宣传视频</button>
+        <button class="dt-stage-tab" data-tab-target="um-stage-files">一稿三件成果</button>
+        <button class="dt-stage-tab" data-tab-target="um-stage-edit">侧栏点选改 PPT</button>
+        <button class="dt-stage-tab" data-tab-target="um-stage-voice">口述变周报</button>
+        <button class="dt-stage-tab" data-tab-target="um-stage-meeting">鼠标会议纪要</button>
+      </div>
+
+      <div class="dt-hero-stage" data-reveal-block>
+        <!-- Tab 1: 宣传视频 -->
+        <div class="dt-stage-panel active" id="um-stage-video" data-tab-panel="um-hero-stage">
+          <div class="dt-video-wrap">
+            <video src="./assets/shared/umouse-promo.mp4" autoplay muted loop playsinline poster="./assets/umouse/um_focus_files3.png"></video>
+            <div class="dt-video-overlay">
+              <div class="dt-video-badge-row">
+                <span class="dt-video-tag">uMouse 2.0 · 把想法变成看得见的成果</span>
+                <span class="dt-video-tag">悬停右下角调节原声音量</span>
+              </div>
+              <div class="dt-video-controls">
+                <div class="dt-video-caption">
+                  <h3>从一次按下鼠标开口，到三份可直接打开核对的正式文档</h3>
+                  <p>侧栏实时预览 Word / Excel / PPTX，想改哪里直接点选补充一句话</p>
+                </div>
+                <div class="dt-sound-cluster">
+                  <div class="dt-sound-widget">
+                    <div class="dt-volume-drawer">
+                      <input type="range" min="0" max="100" value="0" class="dt-volume-slider" aria-label="音量调节" />
+                    </div>
+                    <button type="button" class="dt-round-ctrl" data-video-mute aria-label="开关声音">🔇</button>
+                  </div>
+                  <button type="button" class="dt-round-ctrl" data-video-fullscreen aria-label="全屏观看">⛶</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: 一稿三件成果 -->
+        <div class="dt-stage-panel" id="um-stage-files" data-tab-panel="um-hero-stage">
+          <div class="dt-stage-shot">
+            <div class="dt-stage-shot-copy">
+              <span class="sc-stage-kicker c-sky">真实交付</span>
+              <h3>放进一份资料，同时拿到 PPT、表格与报告</h3>
+              <div class="sc-stage-kpis">
+                <div class="sc-kpi-tile">
+                  <strong>3 份成品</strong>
+                  <span>PPTX / XLSX / DOCX</span>
+                </div>
+                <div class="sc-kpi-tile">
+                  <strong>¥2,500 核平</strong>
+                  <span>跨表明细自动校验</span>
+                </div>
+              </div>
+              <ul class="dt-check-list sc-concise-checks">
+                <li>自动核对各部门明细占比与汇总总额</li>
+                <li>成果区一键侧栏直开预览，无需切软件</li>
+                <li>同步附带可按部门筛选的交互数据视图</li>
+              </ul>
+            </div>
+            <div class="dt-stage-shot-media sc-studio-showcase tint-sky">
+              <div class="sc-app-frame">
+                <div class="sc-window-bar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">uMouse 2.0 · 一稿三件任务交付与侧栏预览</span>
+                  <span class="sc-win-zoom">点击放大 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_files3.png" data-zoom-src="./assets/umouse/um_p01_02.jpg" alt="uMouse 2.0 真实任务交付三份文件与侧栏预览" data-zoomable />
+              </div>
+              <span class="sc-shot-badge"><i class="sc-live-dot"></i>三份正式办公文件已就绪</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: 侧栏点选改 PPT -->
+        <div class="dt-stage-panel" id="um-stage-edit" data-tab-panel="um-hero-stage">
+          <div class="dt-stage-shot">
+            <div class="dt-stage-shot-copy">
+              <span class="sc-stage-kicker c-emerald">定向微调</span>
+              <h3>想改哪里选中说一句，其余排版零翻车</h3>
+              <div class="sc-stage-kpis">
+                <div class="sc-kpi-tile">
+                  <strong>元素级</strong>
+                  <span>精准定位标题与区块</span>
+                </div>
+                <div class="sc-kpi-tile">
+                  <strong>0 乱版</strong>
+                  <span>原字号配色完整保留</span>
+                </div>
+              </div>
+              <ul class="dt-check-list sc-concise-checks">
+                <li>侧栏框选第一页标题，口述即可定向改写</li>
+                <li>同一任务上下文连续打磨，修改记录可查</li>
+                <li>改完直接在侧栏实时核对最新 PPTX 成品</li>
+              </ul>
+            </div>
+            <div class="dt-stage-shot-media sc-studio-showcase tint-mint">
+              <div class="sc-app-frame">
+                <div class="sc-window-bar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">uMouse 2.0 · 演示侧栏定向修改「费用评审」</span>
+                  <span class="sc-win-zoom">点击放大 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_edit_after.png" data-zoom-src="./assets/umouse/um_p05_02.jpg" alt="PPTX 标题定向修改为费用评审后的实际画面" data-zoomable />
+              </div>
+              <span class="sc-shot-badge"><i class="sc-live-dot"></i>已将标题定向更新为「费用评审」</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: 口述变周报 -->
+        <div class="dt-stage-panel" id="um-stage-voice" data-tab-panel="um-hero-stage">
+          <div class="dt-stage-shot">
+            <div class="dt-stage-shot-copy">
+              <span class="sc-stage-kicker c-violet">智能表达</span>
+              <h3>嘴上说得零散，落笔也是结构清晰的周报</h3>
+              <div class="sc-stage-kpis">
+                <div class="sc-kpi-tile">
+                  <strong>5 大文体</strong>
+                  <span>汇报 / 纪要 / 文案等</span>
+                </div>
+                <div class="sc-kpi-tile">
+                  <strong>直填原框</strong>
+                  <span>有焦点直接回填正文</span>
+                </div>
+              </div>
+              <ul class="dt-check-list sc-concise-checks">
+                <li>按住鼠标 AI 键随口说，自动归类进展与待办</li>
+                <li>有光标直填微信/邮件，无焦点自动弹窗确认</li>
+                <li>内置试说体验，满意后再按习惯开启常驻</li>
+              </ul>
+            </div>
+            <div class="dt-stage-shot-media sc-studio-showcase tint-violet">
+              <div class="sc-app-frame">
+                <div class="sc-window-bar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">uMouse 语音中心 · 工作汇报技能成稿预览</span>
+                  <span class="sc-win-zoom">点击放大 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_dictation.png" data-zoom-src="./assets/umouse/um_p08_01.jpg" alt="零散口述通过工作汇报技能生成的结构化正文" data-zoomable />
+              </div>
+              <span class="sc-shot-badge"><i class="sc-live-dot"></i>零散口述已自动整理为标准周报</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: 鼠标会议纪要 -->
+        <div class="dt-stage-panel" id="um-stage-meeting" data-tab-panel="um-hero-stage">
+          <div class="dt-stage-shot">
+            <div class="dt-stage-shot-copy">
+              <span class="sc-stage-kicker c-indigo">智能会议</span>
+              <h3>连接智能鼠标，开完会行动表已经排好</h3>
+              <div class="sc-stage-kpis">
+                <div class="sc-kpi-tile">
+                  <strong>区分发言人</strong>
+                  <span>多语种实时双语转写</span>
+                </div>
+                <div class="sc-kpi-tile">
+                  <strong>直出行动表</strong>
+                  <span>负责人与待拍板项</span>
+                </div>
+              </div>
+              <ul class="dt-check-list sc-concise-checks">
+                <li>自动区分每位发言人，会后支持录音回放</li>
+                <li>提炼会议结论、事项负责人与截止时间</li>
+                <li>自动单列待确认风险项，一键导出文档</li>
+              </ul>
+            </div>
+            <div class="dt-stage-shot-media sc-studio-showcase tint-indigo">
+              <div class="sc-app-frame">
+                <div class="sc-window-bar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">uMouse 2.0 · 项目周会自动生成任务安排表</span>
+                  <span class="sc-win-zoom">点击放大 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_meeting_tbl.png" data-zoom-src="./assets/umouse/um_p13_02.jpg" alt="项目周会自动生成的任务安排表" data-zoomable />
+              </div>
+              <span class="sc-shot-badge"><i class="sc-live-dot"></i>任务安排表与待确认事项已生成</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第二幕 A：100vw 全出血无限循环轮播 + Obsidian Dock 双视图幕帘擦除 -->
+  <section class="dt-section sec-gray" id="unique">
+    <div class="container">
+      <div class="dt-sec-head">
+        <span class="dt-tilted-badge purple">@平台独有体验</span>
+        <h2 data-reveal-title>
+          越用越顺手，<span class="dt-draw-wrap">每个细节<svg class="dt-draw-svg" viewBox="0 0 180 18" preserveAspectRatio="none"><path class="dt-draw-path" pathLength="1" stroke="#389BFF" d="M4 12C48 5 130 4 176 8C122 9.5 60 12 24 15.5"/></svg></span>都留好分寸
+        </h2>
+        <p>相比只有聊天框的纯软件助手，uMouse 2.0 把语音场景技能、个人词库精确替换、演示定向微调与本机隐私打磨到极致顺手。</p>
+      </div>
+    </div>
+
+    <div class="dt-loop-wrap" data-loop-carousel>
+      <div class="dt-loop-viewport">
+        <div class="dt-loop-track">
+          <!-- 卡 1：口述场景成文 -->
+          <article class="dt-tall-card" style="--beam: #8B5CF6;">
+            <div class="sc-loop-head">
+              <div class="sc-loop-eyebrow-row">
+                <span class="sc-loop-eyebrow c-violet">语音中心</span>
+              </div>
+              <h3>口述场景成文</h3>
+              <p class="sc-card-slogan">随口说要点，按下 AI 键秒变正式文体</p>
+            </div>
+            <div class="dt-tall-card-visual vis-lavender">
+              <span class="sc-visual-zoom-hint">点击放大 ↗</span>
+              <img src="./assets/umouse/um_focus_skills.png" data-zoom-src="./assets/umouse/um_p09_01.png" alt="语音中心五大场景技能开关列表" data-zoomable />
+            </div>
+            <div class="dt-tall-card-foot">
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="sc-obsidian-dock">
+              <div class="sc-dock-point"><i class="sc-dock-dot"></i><span>内置 5 大文体技能 · 先试用再开启</span></div>
+              <div class="sc-dock-bar">
+                <div class="sc-obsidian-switch" data-mini-switch>
+                  <button type="button" class="sc-mini-btn active" data-src="./assets/umouse/um_focus_skills.png" data-zoom="./assets/umouse/um_p09_01.png" data-alt="语音中心五大场景技能开关列表">5 大技能</button>
+                  <button type="button" class="sc-mini-btn" data-src="./assets/umouse/um_focus_dictation.png" data-zoom="./assets/umouse/um_p08_01.jpg" data-alt="零散口述自动成稿工作汇报">周报成品</button>
+                </div>
+                <a href="#download" class="sc-dock-go" aria-label="下载体验">→</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 卡 2：个人词库记忆 -->
+          <article class="dt-tall-card" style="--beam: #FB923C;">
+            <div class="sc-loop-head">
+              <div class="sc-loop-eyebrow-row">
+                <span class="sc-loop-eyebrow c-orange">专属词库</span>
+              </div>
+              <h3>个人词库记忆</h3>
+              <p class="sc-card-slogan">名字与专业术语，永远按你习惯写</p>
+            </div>
+            <div class="dt-tall-card-visual vis-peach">
+              <span class="sc-visual-zoom-hint">点击放大 ↗</span>
+              <img src="./assets/umouse/um_focus_lexicon.png" data-zoom-src="./assets/umouse/um_p11_01.png" alt="语音中心个人记忆词库精确替换设置" data-zoomable />
+            </div>
+            <div class="dt-tall-card-foot">
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="sc-obsidian-dock">
+              <div class="sc-dock-point"><i class="sc-dock-dot"></i><span>定稿精确替换 · 仅存规则不存正文</span></div>
+              <div class="sc-dock-bar">
+                <div class="sc-obsidian-switch" data-mini-switch>
+                  <button type="button" class="sc-mini-btn active" data-src="./assets/umouse/um_focus_lexicon.png" data-zoom="./assets/umouse/um_p11_01.png" data-alt="个人词库精确替换设置">专属词库</button>
+                  <button type="button" class="sc-mini-btn" data-src="./assets/umouse/um_focus_widget.png" data-zoom="./assets/umouse/um_p07_01.png" data-alt="桌面鼠标工作助手实时状态">鼠标助手</button>
+                </div>
+                <a href="#download" class="sc-dock-go" aria-label="下载体验">→</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 卡 3：本机语音找回 -->
+          <article class="dt-tall-card" style="--beam: #38BDF8;">
+            <div class="sc-loop-head">
+              <div class="sc-loop-eyebrow-row">
+                <span class="sc-loop-eyebrow c-sky">隐私安全</span>
+              </div>
+              <h3>本机语音找回</h3>
+              <p class="sc-card-slogan">刚才说过的话，误关窗口也能随时找回</p>
+            </div>
+            <div class="dt-tall-card-visual vis-sky">
+              <span class="sc-visual-zoom-hint">点击放大 ↗</span>
+              <img src="./assets/umouse/um_focus_privacy.png" data-zoom-src="./assets/umouse/um_p12_01.png" alt="本机100条30天语音定稿记录检索" data-zoomable />
+            </div>
+            <div class="dt-tall-card-foot">
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="sc-obsidian-dock">
+              <div class="sc-dock-point"><i class="sc-dock-dot"></i><span>仅本机存 100 条定稿 · 绝不存音频</span></div>
+              <div class="sc-dock-bar">
+                <div class="sc-obsidian-switch" data-mini-switch>
+                  <button type="button" class="sc-mini-btn active" data-src="./assets/umouse/um_focus_privacy.png" data-zoom="./assets/umouse/um_p12_01.png" data-alt="本机语音定稿记录检索">定稿记录</button>
+                  <button type="button" class="sc-mini-btn" data-src="./assets/umouse/um_focus_skills.png" data-zoom="./assets/umouse/um_p09_01.png" data-alt="语音技能按需独立开关">独立开关</button>
+                </div>
+                <a href="#download" class="sc-dock-go" aria-label="下载体验">→</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 卡 4：演示定向微调（真·修改前后对比幕帘擦除！） -->
+          <article class="dt-tall-card" style="--beam: #10B981;">
+            <div class="sc-loop-head">
+              <div class="sc-loop-eyebrow-row">
+                <span class="sc-loop-eyebrow c-emerald">创作侧栏</span>
+              </div>
+              <h3>演示定向微调</h3>
+              <p class="sc-card-slogan">选中某一页标题，只改你想改的那行字</p>
+            </div>
+            <div class="dt-tall-card-visual vis-mint">
+              <span class="sc-visual-zoom-hint">点击放大 ↗</span>
+              <img src="./assets/umouse/um_focus_edit_before.png" data-zoom-src="./assets/umouse/um_p04_03.jpg" alt="定向修改前的费用总览演示页面" data-zoomable />
+            </div>
+            <div class="dt-tall-card-foot">
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="sc-obsidian-dock">
+              <div class="sc-dock-point"><i class="sc-dock-dot"></i><span>框选 PPTX 元素一句话更新 · 零乱版</span></div>
+              <div class="sc-dock-bar">
+                <div class="sc-obsidian-switch" data-mini-switch>
+                  <button type="button" class="sc-mini-btn active" data-src="./assets/umouse/um_focus_edit_before.png" data-zoom="./assets/umouse/um_p04_03.jpg" data-alt="改前：费用总览">改前·总览</button>
+                  <button type="button" class="sc-mini-btn" data-src="./assets/umouse/um_focus_edit_after.png" data-zoom="./assets/umouse/um_p05_02.jpg" data-alt="改后：费用评审">改后·评审</button>
+                </div>
+                <a href="#download" class="sc-dock-go" aria-label="下载体验">→</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 卡 5：会后即刻成表 -->
+          <article class="dt-tall-card" style="--beam: #EC4899;">
+            <div class="sc-loop-head">
+              <div class="sc-loop-eyebrow-row">
+                <span class="sc-loop-eyebrow c-pink">智能会议</span>
+              </div>
+              <h3>会后即刻成表</h3>
+              <p class="sc-card-slogan">讨论刚结束，负责人与截止时间已列好</p>
+            </div>
+            <div class="dt-tall-card-visual vis-lavender">
+              <span class="sc-visual-zoom-hint">点击放大 ↗</span>
+              <img src="./assets/umouse/um_focus_meeting_tbl.png" data-zoom-src="./assets/umouse/um_p13_02.jpg" alt="客户案例专题项目周会自动生成的任务安排表" data-zoomable />
+            </div>
+            <div class="dt-tall-card-foot">
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="sc-obsidian-dock">
+              <div class="sc-dock-point"><i class="sc-dock-dot"></i><span>自动生成责任人表 · 保留待确认项</span></div>
+              <div class="sc-dock-bar">
+                <div class="sc-obsidian-switch" data-mini-switch>
+                  <button type="button" class="sc-mini-btn active" data-src="./assets/umouse/um_focus_meeting_tbl.png" data-zoom="./assets/umouse/um_p13_02.jpg" data-alt="自动生成的任务安排表">行动跟进表</button>
+                  <button type="button" class="sc-mini-btn" data-src="./assets/umouse/um_focus_meeting_set.png" data-zoom="./assets/umouse/um_p13_01.png" data-alt="会议语言与发言人区分设置">发言人设置</button>
+                </div>
+                <a href="#download" class="sc-dock-go" aria-label="下载体验">→</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="dt-carousel-nav">
+        <button type="button" class="dt-carousel-btn" data-carousel-prev aria-label="上一张">‹</button>
+        <button type="button" class="dt-carousel-btn" data-carousel-next aria-label="下一张">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第二幕 B：对标 ClawMouse 升级浅色珠光精密硬件展厅（弯曲导航轨 + 3D 视差橱窗 + 磨砂 HUD） -->
+  <section class="dt-section sec-white" id="mouse">
+    <div class="container">
+      <div class="dt-sec-head">
+        <h2 data-reveal-title>握在手里的物理快捷键，按下就把话说完</h2>
+        <p>不必来回切窗口找对话框。连接 USB 接收器或配对蓝牙鼠标，手不离鼠即可完成语音直填、多语种互译、6 类助手唤醒与高清会议拾音。</p>
+      </div>
+
+      <div class="dt-hw-wrapper" data-reveal-block>
+        <div class="dt-hw-floating-tag">
+          <span class="dt-tilted-badge black">@AI 鼠标</span>
+        </div>
+
+        <div class="sc-hw-studio" data-hw-studio style="--hw-accent: #2563EB; --hw-glow: rgba(59, 130, 246, 0.20);">
+          <!-- 左侧：recent.design 弹性弯曲指示线导航 + 4 档硬件与协同能力切换 -->
+          <div class="sc-hw-nav-col">
+            <div class="sc-hw-nav-top">
+              <span class="sc-hw-counter"><strong data-hw-index>01</strong> / 04 · uMouse 软硬协同</span>
+              <div class="sc-hw-step-group" data-stepper-for="um-hw">
+                <button type="button" class="sc-hw-mini-step" data-step-prev aria-label="上一项">↑</button>
+                <button type="button" class="sc-hw-mini-step" data-step-next aria-label="下一项">↓</button>
+              </div>
+            </div>
+
+            <div class="sc-bending-wrap" data-bending-nav>
+              <svg class="sc-bend-svg" viewBox="0 0 28 380" preserveAspectRatio="none" aria-hidden="true">
+                <path class="sc-bend-track" d="M 8 12 L 8 368" />
+                <path class="sc-bend-path" d="M 8 12 L 8 24 C 8 42 22 44 22 58 C 22 72 8 74 8 92 L 8 368" />
+                <circle class="sc-bend-dot" cx="22" cy="58" r="4" />
+              </svg>
+
+              <div class="sc-hw-list" data-tab-group="um-hw">
+                <button type="button" class="sc-hw-row active" data-tab-target="um-hw-silver" data-hw-num="01" data-accent="#2563EB" data-glow="rgba(59, 130, 246, 0.22)">
+                  <div class="sc-hw-row-head">
+                    <span class="sc-hw-num">01</span>
+                    <span class="sc-hw-name">金属银旗舰 AI 鼠标</span>
+                    <span class="sc-hw-tag-live">桌面主力</span>
+                  </div>
+                  <p class="sc-hw-brief">顶部 AI/截图双键与侧边语音/翻译键，按住开口直填当前输入框</p>
+                  <div class="sc-hw-spec-pills">
+                    <span>有焦点直填</span><span>独立翻译键</span><span>4 档 DPI</span>
+                  </div>
+                </button>
+
+                <button type="button" class="sc-hw-row" data-tab-target="um-hw-pearl" data-hw-num="02" data-accent="#0284C7" data-glow="rgba(56, 189, 248, 0.22)">
+                  <div class="sc-hw-row-head">
+                    <span class="sc-hw-num">02</span>
+                    <span class="sc-hw-name">冰雾白轻巧便携款</span>
+                    <span class="sc-hw-tag-live">移动随行</span>
+                  </div>
+                  <p class="sc-hw-brief">蓝牙 + 2.4G 双模直连，轻音微动与圆润握感，出差随时随口出稿</p>
+                  <div class="sc-hw-spec-pills">
+                    <span>蓝牙/2.4G双模</span><span>6 类助手映射</span><span>轻量握感</span>
+                  </div>
+                </button>
+
+                <button type="button" class="sc-hw-row" data-tab-target="um-hw-widget" data-hw-num="03" data-accent="#7C3AED" data-glow="rgba(139, 92, 246, 0.20)">
+                  <div class="sc-hw-row-head">
+                    <span class="sc-hw-num">03</span>
+                    <span class="sc-hw-name">手边悬浮语音助手</span>
+                    <span class="sc-hw-tag-live">词库精替</span>
+                  </div>
+                  <p class="sc-hw-brief">连接即见语音次数、定稿字数与场景开关，专属词库自动零错字</p>
+                  <div class="sc-hw-spec-pills">
+                    <span>5 大文体技能</span><span>个人词库</span><span>不自动发送</span>
+                  </div>
+                </button>
+
+                <button type="button" class="sc-hw-row" data-tab-target="um-hw-meeting" data-hw-num="04" data-accent="#059669" data-glow="rgba(16, 185, 129, 0.20)">
+                  <div class="sc-hw-row-head">
+                    <span class="sc-hw-num">04</span>
+                    <span class="sc-hw-name">智能会议高清拾音</span>
+                    <span class="sc-hw-tag-live">会后成表</span>
+                  </div>
+                  <p class="sc-hw-brief">开启会议语言、实时翻译与发言人区分，散会直接拿到任务清单</p>
+                  <div class="sc-hw-spec-pills">
+                    <span>发言人区分</span><span>双语字幕</span><span>一键导出</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右侧：3D 光标微倾浅色珠光展台 + 悬浮磨砂 HUD + 实时链路条 -->
+          <div class="sc-hw-stage-dark" data-tilt-stage>
+            <div class="sc-hw-spotlight" aria-hidden="true"></div>
+            <div class="sc-hw-grid-bg" aria-hidden="true"></div>
+
+            <div class="sc-hw-panel active" id="um-hw-silver" data-tab-panel="um-hw">
+              <span class="sc-hud-chip pos-tl"><i class="sc-hud-dot"></i>实体 AI / 截图 / 语音独立键</span>
+              <span class="sc-hud-chip pos-tr">有焦点直填原输入框</span>
+              <span class="sc-hud-chip pos-bl">支持 6 类助手自由映射</span>
+              <div class="sc-hw-3d-wrap">
+                <img src="./assets/umouse/um_p10_01.png" alt="uMouse 金属银旗舰 AI 语音鼠标" />
+              </div>
+            </div>
+
+            <div class="sc-hw-panel" id="um-hw-pearl" data-tab-panel="um-hw">
+              <span class="sc-hud-chip pos-tl"><i class="sc-hud-dot"></i>蓝牙 + USB 接收器双模直连</span>
+              <span class="sc-hud-chip pos-tr">多语种实时互译</span>
+              <span class="sc-hud-chip pos-bl">4 档 DPI 随手切换</span>
+              <div class="sc-hw-3d-wrap">
+                <img src="./assets/umouse/um_p02_02.png" alt="uMouse 冰雾白便携 AI 鼠标" />
+              </div>
+            </div>
+
+            <div class="sc-hw-panel" id="um-hw-widget" data-tab-panel="um-hw">
+              <span class="sc-hud-chip pos-tl"><i class="sc-hud-dot"></i>实时显示累计字数与状态</span>
+              <span class="sc-hud-chip pos-tr">仅留规则 · 不存正文</span>
+              <span class="sc-hud-chip pos-bl">确认后写入 · 绝不误发</span>
+              <div class="sc-hw-3d-wrap">
+                <img src="./assets/umouse/um_focus_widget.png" data-zoom-src="./assets/umouse/um_p07_01.png" alt="鼠标工作助手实时桌面浮窗" data-zoomable />
+              </div>
+            </div>
+
+            <div class="sc-hw-panel" id="um-hw-meeting" data-tab-panel="um-hw">
+              <span class="sc-hud-chip pos-tl"><i class="sc-hud-dot"></i>自动区分会议发言人</span>
+              <span class="sc-hud-chip pos-tr">中英多语实时翻译</span>
+              <span class="sc-hud-chip pos-bl">会后直出负责人与截止日</span>
+              <div class="sc-hw-3d-wrap">
+                <img src="./assets/umouse/um_focus_meeting_set.png" data-zoom-src="./assets/umouse/um_p13_01.png" alt="uMouse 智能会议发言人区分设置界面" data-zoomable />
+              </div>
+            </div>
+
+            <div class="sc-hw-pipeline">
+              <div class="sc-pipe-flow">
+                <span class="sc-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span>按住鼠标开口</span>
+                <span class="sc-pipe-arrow">→</span>
+                <span>场景技能 &amp; 词库精替</span>
+                <span class="sc-pipe-arrow">→</span>
+                <strong>直填输入框或交付成稿</strong>
+              </div>
+              <a href="#download" class="sc-hw-cta">免费下载体验 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第三幕：6×3 原位形变 Bento 矩阵（全部 10 张卡统一升级 macOS 悬浮视窗 + 焦段特写 + 呼吸灯结论徽章） -->
+  <section class="dt-section sec-white" id="suite">
+    <div class="container">
+      <div class="dt-sec-head">
+        <h2 data-reveal-title>
+          今天，从手边<span class="dt-draw-wrap">一件小事<svg class="dt-draw-svg" viewBox="0 0 180 18" preserveAspectRatio="none"><path class="dt-draw-path" pathLength="1" stroke="#389BFF" d="M4 12C50 5 128 4 176 8C120 10 60 12.5 22 16"/></svg></span>开始交付成果
+        </h2>
+        <p>鼠标移入任意功能磁贴，卡片即刻在原位舒展为高清实机工作台，其余磁贴丝滑归位重排。</p>
+      </div>
+
+      <div class="dt-matrix-badge-row">
+        <span class="dt-tilted-badge green">@全能 AI 工作台</span>
+      </div>
+
+      <div class="dt-morph-stage" data-morph-matrix data-reveal-block>
+        <!-- 0: 一稿三件交付 -->
+        <article class="dt-morph-card is-active" style="--tile-bg: #EEF3FA;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><rect x="8" y="12" width="30" height="34" rx="8" fill="#2563EB"/><rect x="18" y="8" width="30" height="34" rx="8" fill="#60A5FA"/><path d="M26 25L31 30L40 20" stroke="#FFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="morph-compact-title">一稿三件交付</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>一稿三件交付</h3>
+                <p>放进一份手边材料，同时拿到可直接打开核对的 PPTX、XLSX 与 DOCX</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">uMouse 2.0 · 一稿三件任务交付</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_files3.png" data-zoom-src="./assets/umouse/um_p01_02.jpg" alt="一稿交付三件文件成果" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>三份正式文件同步核平</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 1: Word 正式报告 -->
+        <article class="dt-morph-card" style="--tile-bg: #ECF2FF;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><rect x="11" y="8" width="34" height="40" rx="9" fill="#2563EB"/><rect x="18" y="18" width="20" height="4" rx="2" fill="#FFF"/><rect x="18" y="26" width="20" height="4" rx="2" fill="#BFDBFE"/><rect x="18" y="34" width="13" height="4" rx="2" fill="#93C5FD"/></svg>
+            </div>
+            <span class="morph-compact-title">Word 报告</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>Word 报告</h3>
+                <p>自动组织费用明细、部门占比与汇总结论，生成排版规范的正式文档</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">expense-report-cn.docx · 侧栏实时预览</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_word.png" data-zoom-src="./assets/umouse/um_p04_02.jpg" alt="Word 费用报告实际预览" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>明细表格与结论自动排版</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2: Excel 工作簿 -->
+        <article class="dt-morph-card" style="--tile-bg: #EEF8EA;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="um2" x1="10" y1="8" x2="46" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#34D399"/><stop offset="1" stop-color="#059669"/></linearGradient></defs><path d="M28 8L46 18V38L28 48L10 38V18L28 8Z" fill="url(#um2)"/><path d="M18 24H38M18 32H38M26 18V38" stroke="#FFF" stroke-width="3.2" stroke-linecap="round"/></svg>
+            </div>
+            <span class="morph-compact-title">Excel 工作簿</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>Excel 工作簿</h3>
+                <p>保留原始明细、求和占比公式与双 Sheet 汇总结构，方便继续核对验算</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">expense-cn.xlsx · 部门汇总双 Sheet</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_excel.png" data-zoom-src="./assets/umouse/um_p04_01.jpg" alt="Excel 部门汇总工作簿预览" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>保留动态公式与双表结构</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3: PPT 演示制作 -->
+        <article class="dt-morph-card" style="--tile-bg: #EBF4FF;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><rect x="8" y="11" width="40" height="28" rx="8" fill="#3B82F6"/><path d="M22 45L28 39L34 45" stroke="#1D4ED8" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 20V30L34 25L25 20Z" fill="#FFF"/></svg>
+            </div>
+            <span class="morph-compact-title">PPT 演示制作</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>PPT 演示制作</h3>
+                <p>提炼关键数字与结构重点，生成可直接上台讲解的高对比度幻灯片</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">expense-deck-cn.pptx · 汇报幻灯片</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_ppt.png" data-zoom-src="./assets/umouse/um_p04_03.jpg" alt="PPT 费用总览演示文稿预览" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>数字视觉重点自动排布</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4: 侧栏定向修改 -->
+        <article class="dt-morph-card" style="--tile-bg: #FCF2EA;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><defs><linearGradient id="um4" x1="10" y1="10" x2="46" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#FB923C"/><stop offset="1" stop-color="#EF4444"/></linearGradient></defs><rect x="10" y="12" width="36" height="32" rx="9" fill="url(#um4)"/><path d="M21 33L33 21M33 21H25M33 21V29" stroke="#FFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="morph-compact-title">侧栏定向修改</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>侧栏定向修改</h3>
+                <p>在侧栏选中对象说一句“把第一页标题改为费用评审”，精准改字不乱排版</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">演示定向微调 · 标题已更新为「费用评审」</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_edit_after.png" data-zoom-src="./assets/umouse/um_p05_02.jpg" alt="PPTX 标题定向修改后成品" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>单元素定向改字 · 零破版</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5: 交互数据看板（已修正绑定 um_focus_dashboard / um_p06_01.jpg） -->
+        <article class="dt-morph-card" style="--tile-bg: #ECF4FE;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><rect x="10" y="28" width="9" height="16" rx="4" fill="#60A5FA"/><rect x="23.5" y="18" width="9" height="26" rx="4" fill="#2563EB"/><rect x="37" y="11" width="9" height="33" rx="4" fill="#38BDF8"/></svg>
+            </div>
+            <span class="morph-compact-title">交互数据看板</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>交互数据看板</h3>
+                <p>一句话把枯燥明细表变成支持按部门点击筛选的交互式费用仪表盘</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">expense-dashboard-cn.html · 可筛选看板</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_dashboard.png" data-zoom-src="./assets/umouse/um_p06_01.jpg" alt="可按部门筛选的费用仪表盘" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>支持按部门实时点击筛选</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6: 网页研究留源（已修正绑定 um_focus_webresearch / um_p06_03.jpg） -->
+        <article class="dt-morph-card" style="--tile-bg: #F3F1FF;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="17" stroke="url(#um6)" stroke-width="5.5"/><defs><linearGradient id="um6" x1="10" y1="10" x2="46" y2="46" gradientUnits="userSpaceOnUse"><stop stop-color="#3B82F6"/><stop offset="0.5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#FACC15"/></linearGradient></defs></svg>
+            </div>
+            <span class="morph-compact-title">网页研究留源</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>网页研究留源</h3>
+                <p>读取公开网页归纳结构化要点，每条结论均保留真实来源链接可追溯</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">网页浏览研究 · 要点归纳与原网页对照</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_webresearch.png" data-zoom-src="./assets/umouse/um_p06_03.jpg" alt="网页研究提取要点并保留来源" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>结论直连原始公开网页来源</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7: 口述转工作汇报 -->
+        <article class="dt-morph-card" style="--tile-bg: #F4F2FF;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><path d="M28 11C22.5 11 18 15.5 18 21V28C18 33.5 22.5 38 28 38C33.5 38 38 33.5 38 28V21C38 15.5 33.5 11 28 11Z" fill="#818CF8"/><path d="M13 28C13 36.3 19.7 43 28 43C36.3 43 43 36.3 43 28" stroke="#6366F1" stroke-width="4" stroke-linecap="round"/><text x="24" y="29" fill="#FFF" font-size="13" font-weight="800">A</text></svg>
+            </div>
+            <span class="morph-compact-title">口述转周报</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>口述转周报</h3>
+                <p>按住鼠标说出零散花费与安排，自动整理出进展、结果、问题与下一步</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">语音中心 · 工作汇报技能结构化成稿</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_dictation.png" data-zoom-src="./assets/umouse/um_p08_01.jpg" alt="零散口述转正式工作汇报" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>进展 / 结果 / 下一步自动分栏</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8: 周期复盘任务（已修正绑定 um_focus_periodic / um_p06_02.jpg） -->
+        <article class="dt-morph-card" style="--tile-bg: #EAF5FE;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><rect x="10" y="10" width="36" height="36" rx="11" fill="#2563EB"/><path d="M28 18V28L35 32" stroke="#FFF" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="morph-compact-title">周期复盘任务</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>周期复盘任务</h3>
+                <p>关联本地项目文件夹并设置运行周期，自动核对加总关系并保留历史</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">定时任务 · 本地目录费用复盘校验</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_periodic.png" data-zoom-src="./assets/umouse/um_p06_02.jpg" alt="本地项目周期任务复盘结果" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>按周期自动核对本地资料</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9: 专业插件市场 -->
+        <article class="dt-morph-card" style="--tile-bg: #EEF6FF;">
+          <div class="morph-compact">
+            <div class="morph-app-icon">
+              <svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="18" stroke="#E5E7EB" stroke-width="2"/><path d="M17 15C23 10 33 10 39 15L33 21C29.5 18.5 26.5 18.5 23 21L17 15Z" fill="#FB923C"/><path d="M41 17C46 23 46 33 41 39L35 33C37.5 29.5 37.5 26.5 35 23L41 17Z" fill="#22C55E"/><path d="M39 41C33 46 23 46 17 41L23 35C26.5 37.5 29.5 37.5 33 35L39 41Z" fill="#3B82F6"/><path d="M15 39C10 33 10 23 15 17L21 23C18.5 26.5 18.5 29.5 21 33L15 39Z" fill="#FACC15"/></svg>
+            </div>
+            <span class="morph-compact-title">专业插件市场</span>
+          </div>
+          <div class="morph-expanded">
+            <div class="morph-exp-head">
+              <div>
+                <h3>专业插件市场</h3>
+                <p>侧栏原生连接 PDF/Office 以及 Jupyter Notebook、Typst 排版与 Zotero 文献库</p>
+              </div>
+              <a href="#download" class="circle-arrow" aria-label="下载体验">→</a>
+            </div>
+            <div class="morph-exp-window">
+              <div class="morph-exp-window-inner">
+                <div class="sc-mini-winbar">
+                  <span class="sc-win-dots"><i></i><i></i><i></i></span>
+                  <span class="sc-win-title">uMouse 插件市场 · 办公与科研原生扩展</span>
+                  <span class="sc-win-zoom">原图 ↗</span>
+                </div>
+                <img src="./assets/umouse/um_focus_plugins.png" data-zoom-src="./assets/umouse/um_p14_01.png" alt="客户端插件市场目录" data-zoomable />
+              </div>
+              <span class="sc-morph-badge"><i class="sc-live-dot"></i>Jupyter / Typst / Zotero 一键启用</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第三幕 B：底层三联动效卡 + 对标 ClawMouse 轻盈 2×2 优势对比（一键切换对照纯软件助手） -->
+  <section class="dt-section sec-gray" id="compare">
+    <div class="container">
+      <div class="dt-sec-head">
+        <h2 data-reveal-title>不止是一个对话窗口<br />更是顺手好用的个人工作搭档</h2>
+        <p>手边硬件入口、完整文件交付与本机隐私分寸三位一体，让每一次开口和每一次改稿都省心落地。</p>
+      </div>
+
+      <div class="dt-pillars-grid" data-pillars-interactive data-stagger-group>
+        <!-- 卡 1：手边即入口 -->
+        <div class="dt-pillar-card" data-reveal-item>
+          <div>
+            <div class="dt-pillar-title-wrap">
+              <h3>手边即入口</h3>
+              <svg class="dt-pillar-brush" viewBox="0 0 210 18" preserveAspectRatio="none">
+                <path pathLength="1" stroke="#38BDF8" d="M4 11C52 9 118 6 164 6L96 13C134 13 176 11 204 10" />
+              </svg>
+            </div>
+            <p>不必中断当前思路找窗口<br />按下鼠标语音键，文字直接回填当前焦点输入框</p>
+          </div>
+
+          <div class="sc-pillar-scene">
+            <span class="sc-float-chip" style="left: 12px; top: -10px; --fx: 20px; --fy: 20px; --fd: 0ms;">
+              <i class="sc-chip-dot"></i>语音直填当前输入框
+            </span>
+            <span class="sc-float-chip" style="right: 10px; bottom: -10px; --fx: -20px; --fy: -16px; --fd: 80ms;">
+              <i class="sc-chip-dot blue"></i>6 类 AI 助手一键呼出
+            </span>
+
+            <div class="sc-scene-stage" style="background: linear-gradient(160deg, #EBF3FF 0%, #DBEAFE 100%);">
+              <svg width="220" height="184" viewBox="0 0 220 184" fill="none">
+                <circle class="sc-wave-ring r2" cx="110" cy="92" r="66" stroke="rgba(37,99,235,0.14)" stroke-width="1.5"/>
+                <circle class="sc-wave-ring r1" cx="110" cy="92" r="46" stroke="rgba(37,99,235,0.26)" stroke-width="1.5"/>
+                <rect x="78" y="34" width="64" height="116" rx="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+                <line x1="110" y1="36" x2="110" y2="82" stroke="#DBEAFE" stroke-width="2"/>
+                <rect x="105" y="50" width="10" height="20" rx="5" fill="#2563EB"/>
+                <rect class="sc-wave-bar b2" x="103" y="76" width="14" height="14" rx="4" fill="#10B981"/>
+                <text x="106" y="86" fill="#FFF" font-size="8" font-weight="800">AI</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- 卡 2：一稿出三件 -->
+        <div class="dt-pillar-card" data-reveal-item>
+          <div>
+            <div class="dt-pillar-title-wrap">
+              <h3>一稿出三件</h3>
+              <svg class="dt-pillar-brush" viewBox="0 0 210 18" preserveAspectRatio="none">
+                <path pathLength="1" stroke="#8B5CF6" d="M4 11C56 9 124 7 168 7L112 14C144 14 178 12 202 11" />
+              </svg>
+            </div>
+            <p>从日常汇报到科研插件开箱即用<br />一份手边材料同时交付报告、公式表与演示文稿</p>
+          </div>
+
+          <div class="sc-pillar-scene">
+            <span class="sc-float-chip" style="top: -12px; right: 16px; --fx: 0px; --fy: 18px; --fd: 40ms;">
+              <i class="sc-chip-dot blue"></i>侧栏点选一句话改稿
+            </span>
+
+            <div class="sc-scene-stage" style="background: linear-gradient(180deg, #F5F3FF 0%, #EDE9FE 100%);">
+              <div class="sc-deck-card left">
+                <span class="sc-doc-tag" style="background:#DBEAFE; color:#1D4ED8;">DOCX</span>
+                <div class="sc-doc-lines"><i style="width:88%"></i><i style="width:68%"></i><i style="width:76%"></i></div>
+                <span style="font-size:10px; color:#6B7280; font-weight:600;">正式说明报告</span>
+              </div>
+
+              <div class="sc-deck-card center">
+                <span class="sc-doc-tag" style="background:#D1FAE5; color:#047857;">XLSX</span>
+                <div class="sc-doc-lines"><i style="width:90%"></i><i style="width:72%"></i><i style="width:84%"></i></div>
+                <span style="font-size:10px; color:#374151; font-weight:700;">公式汇总工作簿</span>
+              </div>
+
+              <div class="sc-deck-card right">
+                <span class="sc-doc-tag" style="background:#EDE9FE; color:#6D28D9;">PPTX</span>
+                <div class="sc-doc-lines"><i style="width:78%"></i><i style="width:92%"></i><i style="width:60%"></i></div>
+                <span style="font-size:10px; color:#6B7280; font-weight:600;">高对比演示稿</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 卡 3：隐私留分寸 -->
+        <div class="dt-pillar-card" data-reveal-item>
+          <div>
+            <div class="dt-pillar-title-wrap">
+              <h3>隐私留分寸</h3>
+              <svg class="dt-pillar-brush" viewBox="0 0 210 18" preserveAspectRatio="none">
+                <path pathLength="1" stroke="#10B981" d="M4 11C56 9 124 7 168 7L102 14C138 14 176 12 204 11" />
+              </svg>
+            </div>
+            <p>所有语音能力均默认克制、开关自主<br />仅本机留存定稿不存音频，词库只存主动规则</p>
+          </div>
+
+          <div class="sc-pillar-scene">
+            <span class="sc-float-chip" style="top: -12px; left: 16px; --fx: 10px; --fy: 16px; --fd: 60ms;">
+              <i class="sc-chip-dot"></i>绝不上传原始语音音频
+            </span>
+
+            <div class="sc-scene-stage" style="background: linear-gradient(160deg, #ECFDF5 0%, #D1FAE5 100%);">
+              <div class="sc-gate-panel">
+                <div class="sc-gate-row">
+                  <span>词库规则：青州 → 轻舟</span>
+                  <span class="sc-switch always-on"></span>
+                </div>
+                <div class="sc-gate-row">
+                  <span>本机留存：上限 100 条 / 30 天</span>
+                  <span class="sc-switch"></span>
+                </div>
+                <div class="sc-gate-row" style="padding-top:6px; border-top:1px solid #F3F4F6; font-size:11px; color:#059669;">
+                  <span>● 生成内容确认后才写入</span>
+                  <strong>受控</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 轻盈 2×2 个人核心优势对比（一键切换「uMouse 2.0 优势 / 对照纯软件助手」） -->
+      <div class="sc-edge-showcase" data-edge-showcase data-reveal-block>
+        <div class="sc-edge-head">
+          <div>
+            <span class="sc-vs-kicker">核心优势一览</span>
+            <h3>不止于网页聊天框，专为高频个人办公补齐 4 大顺手体验</h3>
+            <p>不必来回切窗口复制粘贴，也不用忍受整页重画乱排版，让 AI 真正融进日常手边动作。</p>
+          </div>
+
+          <div class="sc-edge-toggle" role="tablist" aria-label="视角切换">
+            <button type="button" class="sc-edge-btn active" data-edge-mode="claw">uMouse 2.0 优势</button>
+            <button type="button" class="sc-edge-btn" data-edge-mode="diff">对照纯软件助手</button>
+          </div>
+        </div>
+
+        <div class="sc-edge-grid">
+          <article class="sc-edge-card tone-sky">
+            <div class="sc-edge-top">
+              <span class="sc-edge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v4"/><path d="M4 12h1.5M18.5 12H20"/></svg>
+              </span>
+              <span class="sc-edge-pill">顺手优势 01</span>
+            </div>
+            <h4>手不离鼠直填原框</h4>
+            <p class="sc-edge-desc">按住鼠标语音键开口即成正式文体，有光标焦点直接回填微信、邮件与文档输入框。</p>
+            <div class="sc-edge-compare">
+              <span class="sc-cmp-other">纯软件助手：切窗口复制粘贴</span>
+              <span class="sc-cmp-arrow">→</span>
+              <strong class="sc-cmp-us">物理按键直达当前光标</strong>
+            </div>
+          </article>
+
+          <article class="sc-edge-card tone-mint">
+            <div class="sc-edge-top">
+              <span class="sc-edge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+              </span>
+              <span class="sc-edge-pill">顺手优势 02</span>
+            </div>
+            <h4>一稿直出三件正式文件</h4>
+            <p class="sc-edge-desc">丢进一份手边数据，同步产出并核平 Word、带公式 Excel 与 PPTX，侧栏直接预览。</p>
+            <div class="sc-edge-compare">
+              <span class="sc-cmp-other">纯软件助手：零散文本手动排版</span>
+              <span class="sc-cmp-arrow">→</span>
+              <strong class="sc-cmp-us">三件成品同步交付核对</strong>
+            </div>
+          </article>
+
+          <article class="sc-edge-card tone-amber">
+            <div class="sc-edge-top">
+              <span class="sc-edge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              </span>
+              <span class="sc-edge-pill">顺手优势 03</span>
+            </div>
+            <h4>框选对象定向微调</h4>
+            <p class="sc-edge-desc">在演示侧栏直接选中想改的标题或区域说一句，字号、配色与其余页面完整不动。</p>
+            <div class="sc-edge-compare">
+              <span class="sc-cmp-other">纯软件助手：整页重做容易跑版</span>
+              <span class="sc-cmp-arrow">→</span>
+              <strong class="sc-cmp-us">元素级精修零翻车</strong>
+            </div>
+          </article>
+
+          <article class="sc-edge-card tone-violet">
+            <div class="sc-edge-top">
+              <span class="sc-edge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.6 3 7.7 7 9 4-1.3 7-4.4 7-9V6l-7-3Z"/><path d="m9.2 12 2 2 3.8-4"/></svg>
+              </span>
+              <span class="sc-edge-pill">顺手优势 04</span>
+            </div>
+            <h4>专属词库与本机隐私</h4>
+            <p class="sc-edge-desc">专业术语与人名定稿精确替换；语音定稿记录默认关闭、仅存本机且绝不保存音频。</p>
+            <div class="sc-edge-compare">
+              <span class="sc-cmp-other">纯软件助手：同音错字且云留痕</span>
+              <span class="sc-cmp-arrow">→</span>
+              <strong class="sc-cmp-us">本机可控 · 随时一键清空</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第四幕 A：纯个人版 3 档使用方式（参考 ClawMouse 去除跨产品干扰） + 矢量 6 宫格贴心保障 -->
+  <section class="dt-section sec-white" id="plans">
+    <div class="container">
+      <div class="dt-sec-head">
+        <h2 data-reveal-title style="display:inline-block; position:relative;">
+          <span class="dt-draw-wrap">轻盈、透明<svg class="dt-draw-svg" viewBox="0 0 190 18" preserveAspectRatio="none"><path class="dt-draw-path" pathLength="1" stroke="#C084FC" d="M4 12C54 8 130 6 184 6L96 14C136 14 168 12 186 11" /></svg></span>的上手方式<svg class="dt-sparkle-svg" viewBox="0 0 28 28" fill="none"><path d="M5 13L2 6M14 9V2M21 15L26 10" stroke="#389BFF" stroke-width="3" stroke-linecap="round"/></svg>
+        </h2>
+        <p>面向每一位知识工作者与创作者打造：从纯软件免费体验，到配齐 AI 语音鼠标解锁全套手边快捷键，按你的节奏自然开启。</p>
+      </div>
+
+      <div class="dt-plans-grid" data-stagger-group>
+        <div class="dt-plan-card" data-reveal-item>
+          <div>
+            <div class="audience">纯软件快速上手</div>
+            <div class="dt-plan-tier">uMouse 2.0 桌面客户端</div>
+            <div class="dt-plan-price">免费体验 <small>Windows / macOS 双端直装</small></div>
+            <ul class="dt-plan-list">
+              <li>一稿直出 Word / Excel / PPTX 三份正式文档</li>
+              <li>侧栏实时预览并支持演示元素级定向修改</li>
+              <li>一键生成可按维度点击筛选的交互数据看板</li>
+              <li>内置公开网页研究留源与本地目录周期复盘</li>
+            </ul>
+          </div>
+          <a href="#download" class="dt-plan-foot">
+            <span>立即免费下载安装</span>
+            <span class="circle-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="dt-plan-card featured" data-reveal-item>
+          <span class="dt-plan-badge">个人主推 · 软硬满血</span>
+          <div>
+            <div class="audience">效率党与高频创作者</div>
+            <div class="dt-plan-tier">uMouse 2.0 + AI 语音鼠标</div>
+            <div class="dt-plan-price">开箱即用 <small>蓝牙 / 2.4G 双模自动连接</small></div>
+            <ul class="dt-plan-list">
+              <li>完整拥有桌面客户端全套文档交付与定向改稿能力</li>
+              <li>实体语音/翻译/AI/截图按键，有焦点直填原输入框</li>
+              <li>解锁 5 大口述文体技能与 6 类 AI 助手自由映射</li>
+              <li>个人记忆词库精确替换，人名与专业术语零错字</li>
+              <li>智能会议高清拾音、实时翻译与自动区分发言人</li>
+            </ul>
+          </div>
+          <a href="#download" class="dt-plan-foot">
+            <span>下载并连接 AI 鼠标</span>
+            <span class="circle-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="dt-plan-card" data-reveal-item>
+          <div>
+            <div class="audience">研发、学术与专业排版</div>
+            <div class="dt-plan-tier">插件生态与本地工作流</div>
+            <div class="dt-plan-price">原生扩展 <small>内置插件市场一键启用</small></div>
+            <ul class="dt-plan-list">
+              <li>原生连接 PDF、电子表格、演示文稿与 Word 深度操作</li>
+              <li>内置 Jupyter Notebook、Typst 排版与 Zotero 文献库</li>
+              <li>关联本地工作文件夹设置周期复盘与自动汇总校验</li>
+              <li>本机仅存最近 100 条语音定稿，隐私可控随时清空</li>
+            </ul>
+          </div>
+          <a href="#download" class="dt-plan-foot">
+            <span>探索客户端插件市场</span>
+            <span class="circle-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 复刻钉钉服务区：第一行逐字波浪 + 第二行随滚动逐字点亮！ -->
+      <div class="dt-sec-head" style="margin-top: 96px; margin-bottom: 40px;">
+        <h2>
+          <span style="display:block;" data-reveal-title>贴心打磨每一处手边细节</span>
+          <span style="display:block;" data-scroll-illuminate>装上就能用，越用越顺手</span>
+        </h2>
+      </div>
+
+      <!-- 矢量升级 6 宫格（零 Emoji，精致线性矢量状态组件） -->
+      <div class="dt-service-bento" data-stagger-group>
+        <a href="#download" class="dt-bento-card tall bento-ice" data-reveal-item>
+          <div>
+            <h4>双端原生轻快体验</h4>
+            <p>全面适配 Windows 10/11 与 macOS Apple Silicon / Intel，侧栏预览秒开不卡顿。</p>
+          </div>
+          <div class="sc-bento-widget light">
+            <div class="sc-bento-icon-ring">
+              <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="5" width="20" height="14" rx="3"/>
+                <path d="M9.5 23h9M14 19v4"/>
+                <path d="M10.5 12l2.2 2.2 4.8-4.8" stroke="#2563EB"/>
+              </svg>
+            </div>
+            <div class="sc-bento-meta">
+              <span class="sc-bento-status"><i class="sc-live-dot"></i>v2.0 正式版已就绪</span>
+              <strong>Win / Mac 双端直装</strong>
+            </div>
+          </div>
+          <span class="circle-arrow">→</span>
+        </a>
+
+        <a href="#compare" class="dt-bento-card tall bento-dark" data-reveal-item>
+          <div>
+            <h4>本机隐私分寸守护</h4>
+            <p>语音记录默认关闭、仅本机留存最近 100 条定稿文本，绝不保存原始音频，支持随时一键清空。</p>
+          </div>
+          <div class="sc-bento-widget dark">
+            <div class="sc-sla-display">
+              <span class="sc-sla-num">0 音频</span>
+              <span class="sc-sla-tag">本地可控留存</span>
+            </div>
+            <div class="sc-sla-bars" aria-hidden="true">
+              <i style="height: 12px;"></i><i style="height: 20px;"></i><i style="height: 26px;"></i><i style="height: 18px;"></i><i style="height: 24px;"></i><i style="height: 14px;"></i>
+            </div>
+          </div>
+          <span class="circle-arrow">→</span>
+        </a>
+
+        <a href="#unique" class="dt-bento-card bento-lime" data-reveal-item>
+          <div>
+            <h4>5 大口述文体随开随关</h4>
+            <p>工作汇报、提示词优化、营销文案、会议纪要先试用再常驻。</p>
+          </div>
+          <span class="circle-arrow">→</span>
+        </a>
+
+        <a href="#mouse" class="dt-bento-card bento-sky" data-reveal-item>
+          <div>
+            <h4>AI 鼠标插上即连</h4>
+            <p>支持 USB 接收器与蓝牙双模直连，6 类 AI 助手按键按习惯映射。</p>
+          </div>
+          <span class="circle-arrow">→</span>
+        </a>
+
+        <a href="#suite" class="dt-bento-card bento-lavender" data-reveal-item>
+          <div>
+            <h4>个人专属术语词库</h4>
+            <p>一次添加常用人名与缩写，语音定稿自动精确替换告别错字。</p>
+          </div>
+          <span class="circle-arrow">→</span>
+        </a>
+
+        <a href="#download" class="dt-bento-card bento-cream" data-reveal-item>
+          <div>
+            <h4>声云学院新手引导</h4>
+            <p>内置精选高频任务指令模板，装好第一分钟就能跑出真实成果。</p>
+          </div>
+          <span class="circle-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第四幕 B：浅色通透客户端下载转化盒（移除重深色块与 PDF 链接，结构对齐 ClawMouse 浅色双栏转化盒） -->
+  <section class="dt-section sec-white" id="download" style="padding-bottom: 48px;">
+    <div class="container">
+      <div class="dt-convert-box" data-reveal-block>
+        <div class="um-dl-panel">
+          <div>
+            <span class="sc-advisor-kicker"><i class="sc-live-dot"></i>uMouse 2.0 个人版 · 免费下载体验</span>
+            <h3 style="font-size: 26px; font-weight: 800; margin-bottom: 6px;">立即获取 uMouse 2.0 桌面客户端</h3>
+            <p style="font-size: 14px; color: var(--ink-secondary);">装好即可直接体验一稿三件交付与侧栏定向改稿；连接声云 AI 鼠标，自动解锁全套物理语音快捷键。</p>
+          </div>
+
+          <div class="um-dl-cards">
+            <button type="button" class="um-os-btn primary" onclick="window.showDtToast && window.showDtToast('⬇️ 正在为您准备 uMouse 2.0 Windows 安装包 (.exe)')">
+              <span class="um-os-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.8 4.4v7.1H3V5.5Zm8.9-1.3L21 3v8.5h-9.1V4.2ZM3 12.6h7.8v7.1L3 18.6v-6Zm8.9 0H21V21l-9.1-1.3v-7.1Z"/></svg>
+              </span>
+              <span class="um-os-meta">
+                <strong>下载 Windows 版</strong>
+                <small>Win 10 / 11 (64位 .exe)</small>
+              </span>
+            </button>
+
+            <button type="button" class="um-os-btn" onclick="window.showDtToast && window.showDtToast('⬇️ 正在为您准备 uMouse 2.0 macOS 安装包 (.dmg)')">
+              <span class="um-os-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.7 12.7c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.7-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 1.9-1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.4-.1 0-2.5-1-2.5-3.5ZM14.6 6.4c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6 1 .1 2-.5 2.5-1.2Z"/></svg>
+              </span>
+              <span class="um-os-meta">
+                <strong>下载 macOS 版</strong>
+                <small>Apple Silicon / Intel (.dmg)</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="um-try-box">
+            <div class="um-try-label">
+              <span>装好后，第一句不妨试试这样交代：</span>
+              <span>点击一键复制</span>
+            </div>
+            <div class="um-prompt-chips">
+              <button type="button" class="um-prompt-chip" onclick="navigator.clipboard && navigator.clipboard.writeText('把这份资料整理成一页说明，核对关键数字，再生成三页汇报演示。'); window.showDtToast && window.showDtToast('✅ 已复制指令，打开 uMouse 2.0 即可直接试跑！')">
+                <span>“把这份资料整理成一页说明，核对关键数字，再生成三页汇报演示。”</span>
+                <em>复制 ↗</em>
+              </button>
+              <button type="button" class="um-prompt-chip" onclick="navigator.clipboard && navigator.clipboard.writeText('把第一页标题改为费用评审，保持当前配色和其余页面排版不变。'); window.showDtToast && window.showDtToast('✅ 已复制定向改稿指令！')">
+                <span>“把第一页标题改为费用评审，保持当前配色和其余页面排版不变。”</span>
+                <em>复制 ↗</em>
+              </button>
+            </div>
+          </div>
+
+          <div class="sc-advisor-promises">
+            <span>✓ 免费下载开箱体验</span>
+            <span>✓ 本机隐私可控不存音频</span>
+            <span>✓ 兼容声云全系 AI 鼠标</span>
+          </div>
+        </div>
+
+        <div class="dt-qr-panel">
+          <span class="card-tag tag-mint" style="margin-bottom: 8px;">微信扫码 · 个人用户交流与硬件咨询</span>
+          <h4 style="font-size: 20px; font-weight: 800;">加入 uMouse 2.0 体验群</h4>
+          <p style="font-size: 13.5px; color: var(--ink-secondary); margin-top: 4px;">扫码备注「uMouse」，获取最新客户端更新、鼠标配对教程与早鸟福利</p>
+          <img src="./assets/shared/enterprise-wechat-qr.png" alt="声云 uMouse 个人版用户交流二维码" />
+          <p style="font-size: 14px; font-weight: 700; color: #111111;">官方服务直线：<a href="tel:17333207813" style="color: var(--dt-sky-strong);">173-3320-7813</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 复刻钉钉底部巨幅波浪收口 Banner -->
+  <section class="dt-closing-banner">
+    <div class="container">
+      <h2 data-reveal-title>
+        把下一件事，交给 uMouse<br />从手边<span class="dt-draw-wrap">开始<svg class="dt-draw-svg" viewBox="0 0 120 20" preserveAspectRatio="none"><path class="dt-draw-path" pathLength="1" stroke="#38BDF8" d="M6 15C38 6 84 5 114 11"/></svg></span>
+      </h2>
+      <p>软件推进完整任务 · AI 鼠标随手语音输入</p>
+      <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap;">
+        <a href="#download" onclick="window.showDtToast && window.showDtToast('⬇️ 正在为您准备 uMouse 2.0 Windows 安装包 (.exe)')" class="btn-pill btn-lg btn-black">↓ 免费下载 Windows 版</a>
+        <a href="#download" onclick="window.showDtToast && window.showDtToast('⬇️ 正在为您准备 uMouse 2.0 macOS 安装包 (.dmg)')" class="btn-pill btn-lg btn-outline">↓ 免费下载 Mac 版</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1:1 声云官网标准页脚（与 sinicloud.com 同步） -->
+  <footer class="sc-official-footer">
+    <div class="container">
+      <div class="sc-ft-links">
+        <div class="sc-ft-col">
+          <div class="sc-ft-group">
+            <h5>核心技术</h5>
+            <ul>
+              <li><a href="https://sinicloud.com/experience/" target="_blank" rel="noreferrer">在线体验 <span class="sc-ft-ext">↗</span></a></li>
+            </ul>
+          </div>
+          <div class="sc-ft-group" style="margin-top: 30px;">
+            <h5>开源生态</h5>
+            <ul>
+              <li><a href="https://sinicloud.com/open-source/" target="_blank" rel="noreferrer">鼠标 SDK</a></li>
+              <li><a href="https://sinicloud.com/open-source/" target="_blank" rel="noreferrer">录音卡 SDK</a></li>
+              <li><a href="https://sinicloud.com/open-source/" target="_blank" rel="noreferrer">DSH 设备插件</a></li>
+              <li><a href="https://sinicloud.com/open-source/" target="_blank" rel="noreferrer">文档中心</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sc-ft-col">
+          <h5>智能硬件</h5>
+          <ul>
+            <li><a href="#mouse">AI 鼠标</a></li>
+            <li><a href="https://sinicloud.com/" target="_blank" rel="noreferrer">AI 录音卡</a></li>
+            <li><a href="https://sinicloud.com/" target="_blank" rel="noreferrer">键盘</a></li>
+            <li><a href="https://sinicloud.com/" target="_blank" rel="noreferrer">手表</a></li>
+            <li><a href="#mouse">其它</a></li>
+          </ul>
+        </div>
+
+        <div class="sc-ft-col">
+          <h5>软件应用</h5>
+          <ul>
+            <li><a href="https://trmachel.github.io/clawmouse-enterprise/" target="_blank" rel="noreferrer">clawMouse</a></li>
+            <li><a href="./">uMouse</a></li>
+            <li><a href="https://sinicloud.com/" target="_blank" rel="noreferrer">SoniNote</a></li>
+            <li><a href="https://sinicloud.com/" target="_blank" rel="noreferrer">SoniBot <span class="sc-ft-ext">↗</span></a></li>
+            <li><a href="https://open.sinicloud.com/" target="_blank" rel="noreferrer">开放平台 <span class="sc-ft-ext">↗</span></a></li>
+            <li><a href="#suite">AI 会议</a></li>
+            <li><a href="https://sinicloud.com/" target="_blank" rel="noreferrer">国产化系统</a></li>
+            <li><a href="#unique">AI 多模态终端平台</a></li>
+          </ul>
+        </div>
+
+        <div class="sc-ft-col">
+          <h5>关于我们</h5>
+          <ul>
+            <li><a href="https://sinicloud.com/about/" target="_blank" rel="noreferrer">企业动态</a></li>
+            <li><a href="#download">合作申请 <span class="sc-ft-ext">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sc-ft-contacts">
+        <div class="sc-ft-col">
+          <h5>投融合作</h5>
+          <ul>
+            <li><a href="tel:15701171006"><span>韩先生</span><span class="sc-ft-num">15701171006</span></a></li>
+            <li><a href="tel:13956971233"><span>班先生</span><span class="sc-ft-num">13956971233</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sc-ft-col">
+          <h5>商务支持</h5>
+          <ul>
+            <li><a href="tel:19315351170"><span>许先生</span><span class="sc-ft-num">19315351170</span></a></li>
+            <li><a href="tel:17681530096"><span>许先生</span><span class="sc-ft-num">17681530096</span></a></li>
+            <li><a href="tel:18855147962"><span>何先生</span><span class="sc-ft-num">18855147962</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sc-ft-col">
+          <h5>售后支持</h5>
+          <ul>
+            <li><a href="tel:17681530096"><span>许先生</span><span class="sc-ft-num">17681530096</span></a></li>
+          </ul>
+        </div>
+
+        <div class="sc-ft-col">
+          <h5>商务邮箱</h5>
+          <ul>
+            <li><a href="mailto:xu_heng_yu@sinicloud.com"><span>许先生</span><span class="sc-ft-num">xu_heng_yu@sinicloud.com</span></a></li>
+            <li><a href="mailto:xu_hu@sinicloud.com"><span>许先生</span><span class="sc-ft-num">xu_hu@sinicloud.com</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sc-ft-meta">
+        <div class="sc-ft-social">
+          <a href="https://sinicloud.com/" target="_blank" rel="noreferrer" aria-label="抖音官方账号">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>
+          </a>
+          <a href="https://sinicloud.com/" target="_blank" rel="noreferrer" aria-label="微信视频号">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10.5c-1.8-3.6-5.2-5.4-7-4-1.7 1.3-1 5.4 1.6 8.3 2.1 2.3 4.3 2.6 5.4 1.2 1.1 1.4 3.3 1.1 5.4-1.2 2.6-2.9 3.3-7 1.6-8.3-1.8-1.4-5.2.4-7 4Z"/></svg>
+          </a>
+        </div>
+
+        <div class="sc-ft-legal">
+          <span>安徽声云智能科技有限公司 © 2026</span>
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noreferrer">皖ICP备 2024036520号</a>
+          <a href="https://beian.mps.gov.cn/" target="_blank" rel="noreferrer">皖公网安备 34019202003076号</a>
+        </div>
+
+        <button type="button" class="sc-ft-lang" aria-label="切换语言">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.8 10h14.4M10 2.5c2.2 2 3.4 4.6 3.4 7.5S12.2 15.5 10 17.5C7.8 15.5 6.6 12.9 6.6 10S7.8 4.5 10 2.5Z"/></svg>
+          <span>简体中文</span>
+        </button>
+      </div>
+
+      <div class="sc-ft-badge-row">
+        <a href="https://launchnest.co" target="_blank" rel="noreferrer" class="sc-launchnest-badge" aria-label="Listed on LaunchNest">
+          <span class="sc-ln-icon" aria-hidden="true">
+            <i class="ln-tl"></i><i class="ln-tr"></i><i class="ln-bl"></i><i class="ln-br"></i>
+          </span>
+          <span class="sc-ln-text">
+            <small>LISTED ON</small>
+            <strong>LAUNCH<em>NEST</em></strong>
+          </span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 与 ClawMouse 一致的极简双钮悬浮 Dock：流光旋转渐变胶囊 + 回到顶部 -->
+  <div class="dt-float-dock">
+    <a href="#download" class="dt-conic-pill" aria-label="免费下载 uMouse 2.0">
+      <span class="dt-conic-inner">
+        <span class="dt-conic-label">免费下载 uMouse 2.0</span>
+        <span class="dt-conic-mascot">⬇️</span>
+      </span>
+    </a>
+    <button type="button" class="dt-dock-btn" data-scroll-top aria-label="回到页面顶部">
+      ↑<span class="dock-tip">回到页面顶部</span>
+    </button>
+  </div>
+
+  <div class="dt-lightbox" id="dt-lightbox"><img src="" alt="放大预览" /></div>
+  <div class="dt-toast" id="dt-toast"></div>
+
+  <script src="./assets/dingtalk-ui.js?v=20261208a"></script>
+</body>
+</html>
